@@ -1,0 +1,136 @@
+{
+  "username": "miteshlohar2005",
+  "name": "Mitesh Ramesh Lohar",
+  "accent": "#58A6FF",
+  "roles": [
+    "Full Stack Developer",
+    "Backend & AI Engineer",
+    "Computer Engineering '27"
+  ],
+  "hero_cmd": "./mitesh --stack fullstack-ai",
+  "hero_badge": "1× Hackathon Winner",
+  "headline": "Building production AI systems and scalable backend architectures.",
+  "about_parts": [
+    {"text": "Final-year Computer Engineering student crafting ", "tone": "muted"},
+    {"text": "Java Spring Boot", "tone": "fg"},
+    {"text": " & ", "tone": "muted"},
+    {"text": "FastAPI", "tone": "fg"},
+    {"text": " microservices, ", "tone": "muted"},
+    {"text": "Next.js", "tone": "fg"},
+    {"text": " web apps, and ", "tone": "muted"},
+    {"text": "RAG / LLM workflows", "tone": "violet"},
+    {"text": ".", "tone": "muted"}
+  ],
+  "now": "agentic RAG pipelines, Spring Boot microservices, and full-stack product engineering",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/mitesh-ramesh-lohar",
+      "url": "https://www.linkedin.com/in/mitesh-ramesh-lohar/"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "mitesh-lohar-portfolio.vercel.app",
+      "url": "https://mitesh-lohar-portfolio.vercel.app/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@miteshlohar2005",
+      "url": "https://github.com/miteshlohar2005"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Lumyx Group",
+      "role": "Full Stack Developer Intern",
+      "period": "Aug 2026 – Nov 2026",
+      "icon": "code",
+      "tone": "cyan"
+    },
+    {
+      "company": "Nayoda",
+      "role": "Full Stack Development Intern",
+      "period": "May 2026 – Jun 2026",
+      "icon": "layers",
+      "tone": "blue"
+    },
+    {
+      "company": "Infosys Springboard",
+      "role": "Artificial Intelligence Intern",
+      "period": "Nov 2025 – Jan 2026",
+      "icon": "spark",
+      "tone": "violet"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "1× Hackathon Winner",
+      "sub": "Competitive Software & AI Engineering",
+      "kind": "trophy"
+    },
+    {
+      "title": "Former Google Gemini Student Ambassador",
+      "sub": "Developer Community & AI Advocacy",
+      "kind": "google"
+    },
+    {
+      "title": "Former Vice President, Red Ribbon Club (NSS)",
+      "sub": "Campus Leadership & Community Outreach",
+      "kind": "ribbon"
+    },
+    {
+      "title": "Final Year Computer Engineering Student at LTCE — 2027",
+      "sub": "B.E. Computer Engineering",
+      "kind": "grad"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "Cortex-Ai-2",
+      "description": "Multi-agent AI assistant with chat, coding, search, vision, and PDF RAG.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "icon": "brain",
+      "tone": "violet",
+      "tags": ["Multi-Agent", "PDF RAG", "Vision"]
+    },
+    {
+      "repo": "ObscuraX",
+      "description": "Dual-use steganography, authenticated encryption, and steganalysis suite.",
+      "language": "Python",
+      "language_color": "#3572A5",
+      "icon": "shield",
+      "tone": "cyan",
+      "tags": ["FastAPI", "React 19", "AES-GCM"]
+    },
+    {
+      "repo": "LandPulse-AI",
+      "description": "AI-powered land acquisition risk prediction and monitoring platform.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "icon": "map",
+      "tone": "green",
+      "tags": ["Risk AI", "Monitoring", "Analytics"]
+    },
+    {
+      "repo": "RailGaadi-AI",
+      "description": "AI Indian railway platform for live train tracking, delays, and guidance.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "icon": "train",
+      "tone": "blue",
+      "tags": ["Live Tracking", "Delay Insights", "AI Assistant"]
+    }
+  ],
+  "skill_categories": {
+    "languages": ["java", "py", "js", "ts"],
+    "frontend": ["react", "nextjs"],
+    "backend": ["nodejs", "express", "spring", "fastapi"],
+    "backend_tags": ["REST APIs", "Microservices"],
+    "databases": ["mongodb", "mysql", "postgres", "redis", "docker", "git"],
+    "ai_tags": ["RAG", "LLM Integration"]
+  }
+}

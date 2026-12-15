@@ -1,0 +1,49 @@
+name: Update profile city, fish, and pacman
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # every day at 00:30 UTC
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/profile.yml", "scripts/**", "profile.json"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Rebuild profile panels on config or script change
+        if: github.event_name == 'push'
+        run: python3 scripts/build_panels.py profile.json .
+
+      - name: 3D contribution city (dark & light)
+        run: |
+          python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d-dark.svg --accent "#58A6FF" --theme dark
+          python3 scripts/city.py ${{ github.repository_owner }} profile/city-3d-light.svg --accent "#0969DA" --theme light
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Fish tank on the contribution graph (dark & light)
+        run: |
+          python3 scripts/fish.py ${{ github.repository_owner }} profile/fish-dark.svg --accent "#58A6FF" --theme dark
+          python3 scripts/fish.py ${{ github.repository_owner }} profile/fish-light.svg --accent "#0969DA" --theme light
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Pac-Man contribution grid (dark & light)
+        run: |
+          python3 scripts/pacman.py ${{ github.repository_owner }} profile/pacman-dark.svg --accent "#58A6FF" --theme dark
+          python3 scripts/pacman.py ${{ github.repository_owner }} profile/pacman-light.svg --accent "#0969DA" --theme light
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg assets/*.svg README.md
+          git commit -m "Update profile visuals" || exit 0
+          git push
